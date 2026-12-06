@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-05",
- "count": 525,
+ "updated": "2026-12-06",
+ "count": 516,
  "events": [
+  {
+   "id": "321977",
+   "host": "수원문화재단",
+   "title": "문화재단 SNS 설문하고 네이버페이 챙기자",
+   "type": "설문/투표",
+   "cat": "상품권",
+   "prize": "네이버페이 5천원권-100명",
+   "prizes": "",
+   "start": "2026-12-05",
+   "end": "2026-12-14",
+   "announce": "2026-12-17",
+   "how": "수원문화재단 SNS 팔로우 → 프로필 링크 설문 참여 → 참여완료 댓글",
+   "big": false,
+   "run": false,
+   "easy": true,
+   "url": ""
+  },
+  {
+   "id": "321976",
+   "host": "독도재단",
+   "title": "독도 SNS 만족도 조사하고 메가커피 받자",
+   "type": "설문/투표",
+   "cat": "상품권",
+   "prize": "메가MGC커피 모바일 금액권 1만원-45명",
+   "prizes": "",
+   "start": "2026-12-04",
+   "end": "2026-12-11",
+   "announce": "2026-12-16",
+   "how": "K독도 유튜브 구독( ) → 이벤트글 좋아요 → 네이버폼 설문·발송정보 제출",
+   "big": false,
+   "run": false,
+   "easy": false,
+   "url": ""
+  },
   {
    "id": "321975",
    "host": "국민체력100",
@@ -1550,23 +1584,6 @@
    "url": ""
   },
   {
-   "id": "321851",
-   "host": "올영라이브",
-   "title": "올영라이브 팔로우 인증하고 상품권 받자",
-   "type": "단순응모",
-   "cat": "상품권",
-   "prize": "올리브영 모바일 상품권-00명",
-   "prizes": "",
-   "start": "2026-11-27",
-   "end": "2026-12-05",
-   "announce": "2026-12-31",
-   "how": "팔로우 후 화면 캡처 → 올리브영 폼에 인증샷 제출 → 참여완료 댓글",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": ""
-  },
-  {
    "id": "321849",
    "host": "대구문화예술진흥원",
    "title": "아츠랜드 유튜브 구독하고 배민상품권 받자",
@@ -3097,23 +3114,6 @@
    "url": ""
   },
   {
-   "id": "321714",
-   "host": "한국만화영상진흥원",
-   "title": "만화인 상담 영상퀴즈 풀고 아메리카노 받자",
-   "type": "퀴즈/퍼즐",
-   "cat": "기프티콘",
-   "prize": "투썸플레이스 아메리카노-30명",
-   "prizes": "",
-   "start": "2026-12-01",
-   "end": "2026-12-05",
-   "announce": "2026-12-09",
-   "how": "다음 게시물 영상 끝까지 시청 → 폼에 정답(권익,마음) 제출",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": ""
-  },
-  {
    "id": "321713",
    "host": "방송미디어통신위원회",
    "title": "정책홍보 만족도 설문하고 커피쿠폰 받자",
@@ -4285,23 +4285,6 @@
    "run": false,
    "easy": false,
    "url": "https://www.instagram.com/p/DgZlTQavwKV"
-  },
-  {
-   "id": "321613",
-   "host": "바이유어",
-   "title": "게시물 리포스트하고 폼폼푸린 뷰티템 받자",
-   "type": "소문내기",
-   "cat": "화장품",
-   "prize": "바이유어 폼폼푸린 에디션 본품 1종 랜덤-3명",
-   "prizes": "",
-   "start": "2026-12-01",
-   "end": "2026-12-05",
-   "announce": "2026-12-07",
-   "how": "팔로우 → 게시물 리포스트 → 이모지 댓글",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": "https://www.instagram.com/p/DgZf-MpTWgV"
   },
   {
    "id": "321608",
@@ -5528,23 +5511,6 @@
    "url": "https://www.instagram.com/reels/DgPE6s6x9hn/"
   },
   {
-   "id": "321507",
-   "host": "오디오디투어",
-   "title": "투어 오픈 축하댓글로 올리브영 쿠폰 받자",
-   "type": "댓글/단문",
-   "cat": "상품권",
-   "prize": "올리브영 모바일 3천원 쿠폰-20명",
-   "prizes": "",
-   "start": "2026-11-26",
-   "end": "2026-12-05",
-   "announce": "2026-12-07",
-   "how": "팔로우 → 오픈 축하댓글 → 친구공유 태그UP",
-   "big": false,
-   "run": false,
-   "easy": true,
-   "url": "https://www.instagram.com/p/DgMtokrD7vF"
-  },
-  {
    "id": "321505",
    "host": "경상북도 소비자행복센터",
    "title": "소비자의 날 퀴즈 풀고 고추바사삭 받자",
@@ -5662,23 +5628,6 @@
    "run": false,
    "easy": false,
    "url": "https://www.instagram.com/p/DgWY7nWk7W4"
-  },
-  {
-   "id": "321490",
-   "host": "써모스",
-   "title": "겨울 제철요리 댓글로 멀티쿡팬 받자",
-   "type": "댓글/단문",
-   "cat": "생활용품",
-   "prize": "듀라코어 논스틱 멀티쿡팬-3명",
-   "prizes": "",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "announce": "2026-12-09",
-   "how": "멀티쿡팬으로 만들 겨울 제철요리 댓글",
-   "big": false,
-   "run": false,
-   "easy": true,
-   "url": "https://www.instagram.com/p/DgWLdxZSMA4"
   },
   {
    "id": "321489",
@@ -6121,40 +6070,6 @@
    "run": false,
    "easy": false,
    "url": "https://www.instagram.com/p/DgJ-oWCN_aj"
-  },
-  {
-   "id": "321444",
-   "host": "경상북도 선거관리위원회",
-   "title": "다섯글자 빈칸 퀴즈 맞히고 네이버페이 받자",
-   "type": "퀴즈/퍼즐",
-   "cat": "상품권",
-   "prize": "네이버페이 포인트 1만원-30명",
-   "prizes": "",
-   "start": "2026-11-26",
-   "end": "2026-12-05",
-   "announce": "2026-12-10",
-   "how": "팔로우 좋아요 → 빈칸 정답 댓글 → 친구태그",
-   "big": false,
-   "run": false,
-   "easy": true,
-   "url": "https://www.instagram.com/p/DgMPQCbkpjf"
-  },
-  {
-   "id": "321443",
-   "host": "폼폼푸린",
-   "title": "갖고 싶은 화장품 댓글로 마스크팩 받자",
-   "type": "댓글/단문",
-   "cat": "화장품",
-   "prize": "폼폼푸린 바이유어 데일리마스크팩 랜덤 1종-3명",
-   "prizes": "",
-   "start": "2026-11-29",
-   "end": "2026-12-05",
-   "announce": "2026-12-09",
-   "how": "바이유어 팔로우 → 파우더 글로우스틱 택1 댓글",
-   "big": false,
-   "run": false,
-   "easy": true,
-   "url": "https://www.instagram.com/p/DgRp8y8q0gw"
   },
   {
    "id": "321376",
@@ -7262,23 +7177,6 @@
    "url": "https://www.instagram.com/p/DgELa8TDwZp"
   },
   {
-   "id": "321102",
-   "host": "한국관광공사 대전충남지사",
-   "title": "서천 동백나무숲 초성퀴즈 풀고 상품권 받자",
-   "type": "퀴즈/퍼즐",
-   "cat": "상품권",
-   "prize": "청라정류소 사투리 술잔세..-3명 외 총 8명",
-   "prizes": "청라정류소 사투리 술잔세트 4개입-3명 다이소 모바일 금액권 1만원권-5명",
-   "start": "2026-11-24",
-   "end": "2026-12-05",
-   "announce": "2026-12-09",
-   "how": "팔로우 → 초성 정답 댓글 → 친구태그·저장 추천",
-   "big": false,
-   "run": false,
-   "easy": true,
-   "url": "https://www.instagram.com/p/DgHh5QNEdS_"
-  },
-  {
    "id": "321086",
    "host": "전통시장육성재단",
    "title": "청년몰 이름 맞히고 투썸 디저트 받자",
@@ -7466,23 +7364,6 @@
    "url": "https://www.instagram.com/p/DgEHJhCD9Oc"
   },
   {
-   "id": "320993",
-   "host": "한국환경산업기술원",
-   "title": "플로깅 사진 인증하고 커피쿠폰 받자",
-   "type": "참여인증",
-   "cat": "기프티콘",
-   "prize": "커피 기프티콘-100명",
-   "prizes": "",
-   "start": "2026-11-23",
-   "end": "2026-12-05",
-   "announce": "2026-12-07",
-   "how": "플로깅 촬영 → 필수 6태그 게시 → 폼제출",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": "https://www.instagram.com/p/DgEGLSNCda5"
-  },
-  {
    "id": "320991",
    "host": "서산시",
    "title": "서산시 SNS 만족도 설문하고 네이버페이 받자",
@@ -7532,23 +7413,6 @@
    "run": false,
    "easy": false,
    "url": "https://www.instagram.com/p/DgEC0fuE_IP"
-  },
-  {
-   "id": "320980",
-   "host": "청양군",
-   "title": "청양군 새해소망 적고 음료쿠폰 받자",
-   "type": "단순응모",
-   "cat": "기프티콘",
-   "prize": "음료 기프티콘 1만원권-100명",
-   "prizes": "",
-   "start": "2026-11-23",
-   "end": "2026-12-05",
-   "announce": "2026-12-08",
-   "how": "소망 댓글 → SNS 팔로우 → 인증샷 폼제출",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": "https://www.instagram.com/p/DgECyTKEtFI"
   },
   {
    "id": "320974",
@@ -7838,23 +7702,6 @@
    "run": false,
    "easy": false,
    "url": "https://www.instagram.com/p/DgEQ9LzynDZ"
-  },
-  {
-   "id": "320863",
-   "host": "맥스포츠",
-   "title": "맥스포츠 핸드볼 중계 퀴즈 풀고 치킨 받자",
-   "type": "퀴즈/퍼즐",
-   "cat": "기프티콘",
-   "prize": "교촌치킨 허니콤보+콜라 125L-20명",
-   "prizes": "",
-   "start": "2026-11-22",
-   "end": "2026-12-05",
-   "announce": "2026-12-09",
-   "how": "맥스포츠 인스타 팔로우 → 중계채널 정답 댓글 → 유튜브 구독 인증 선택",
-   "big": false,
-   "run": false,
-   "easy": false,
-   "url": "https://www.instagram.com/p/DgBk26BILKg"
   },
   {
    "id": "320860",
